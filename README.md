@@ -1,17 +1,19 @@
-<img src="https://github.com/LampVar/YouCanDoIt-for-4.8/blob/main/Assets/Icon.png?raw=true" width=256 />
+<img src="https://github.com/LampVar/YouCanDoIt-ExtendedLife/blob/main/Assets/Icon.png?raw=true" width=256 />
 
 # You Can Do It!
 
 [![Godot Asset Store](https://img.shields.io/github/v/release/Joy-less/YouCanDoIt.svg?label=Godot%20Asset%20Store&logo=godotengine)](https://store.godotengine.org/asset/joyless/you-can-do-it)
 [![Godot Asset Library](https://img.shields.io/github/v/release/Joy-less/YouCanDoIt.svg?label=Godot%20Asset%20Library&logo=godotengine)](https://godotengine.org/asset-library/asset/3267)
 
+Don't worry this ^ is just taking forever :P
+
 Anime girls motivate you every 15-30 minutes in Godot 4.
 
 ## Screenshots
 
-<img src="https://github.com/LampVar/YouCanDoIt-for-4.8/blob/main/Assets/YouCanDoIt%20Screenshot%201.png?raw=true" width=600 />
-<img src="https://github.com/LampVar/YouCanDoIt-for-4.8/blob/main/Assets/YouCanDoIt%20Screenshot%202.png?raw=true" width=600 />
-<img src="https://github.com/LampVar/YouCanDoIt-for-4.8/blob/main/Assets/YouCanDoIt%20Screenshot%203.png?raw=true" width=600 />
+<img src="https://github.com/LampVar/YouCanDoIt-ExtendedLife/blob/main/Assets/YouCanDoIt%20Screenshot%201.png?raw=true" width=600 />
+<img src="https://github.com/LampVar/YouCanDoIt-ExtendedLife/blob/main/Assets/YouCanDoIt%20Screenshot%202.png?raw=true" width=600 />
+<img src="https://github.com/LampVar/YouCanDoIt-ExtendedLife/blob/main/Assets/YouCanDoIt%20Screenshot%203.png?raw=true" width=600 />
 
 ## Features
 
@@ -39,4 +41,4 @@ This plugin is for entertainment purposes only.
 
 ## Fork Notes
 
-Hi, as always if Joyless wants this taken down she has every right but assuming she doesn't care I'm planning on continuing support for this addon for as long as I'm alive and is reasonable for me. I will also try to upload this as a separate addon in the Godot library once I make some programmer art for the icon and come up with a better name :3 I hope the 3'ish people that'll use this are happy that they'll continue being able to use this addon ^w^ 
+Hi, I'm planning on continuing support for this addon for as long as I'm alive and is reasonable for me. I hope the 3'ish people that'll use this are happy that they'll being able to continue using this addon ^w^ 
